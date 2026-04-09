@@ -1,0 +1,65 @@
+{
+  "cookies": [
+    {
+      "name": "wordpress_265478c33ff4209f56b836dda6930b69",
+      "value": "habib%40test%7C1775885580%7CWj9j2Y6ZwsfHjIFzqlSxsgflIufm5J7X0ARVv3dZiX2%7C1e812586c889f62ed983c96ec513a47220b0b0731523cb11a7abaad4f3edf28e",
+      "domain": "habibtest.local",
+      "path": "/wp-content/plugins",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wordpress_265478c33ff4209f56b836dda6930b69",
+      "value": "habib%40test%7C1775885580%7CWj9j2Y6ZwsfHjIFzqlSxsgflIufm5J7X0ARVv3dZiX2%7C1e812586c889f62ed983c96ec513a47220b0b0731523cb11a7abaad4f3edf28e",
+      "domain": "habibtest.local",
+      "path": "/wp-admin",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wordpress_test_cookie",
+      "value": "WP%20Cookie%20check",
+      "domain": "habibtest.local",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wordpress_logged_in_265478c33ff4209f56b836dda6930b69",
+      "value": "habib%40test%7C1775885580%7CWj9j2Y6ZwsfHjIFzqlSxsgflIufm5J7X0ARVv3dZiX2%7Cc26adce4612dc8ad4c65d0ad26181bbde399741f072bee1e6ecd003cf120cc32",
+      "domain": "habibtest.local",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wp-settings-1",
+      "value": "libraryContent%3Dbrowse",
+      "domain": "habibtest.local",
+      "path": "/",
+      "expires": 1807248785.955171,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wp-settings-time-1",
+      "value": "1775712784",
+      "domain": "habibtest.local",
+      "path": "/",
+      "expires": 1807248785.955294,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
